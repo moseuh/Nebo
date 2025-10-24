@@ -1,0 +1,162 @@
+{% extends 'base.html' %}
+{% block title %}Contact Nebo - Save, Lend, Collect{% endblock %}
+
+{% block content %}
+<!-- 🌟 HERO SECTION -->
+<section class="py-5 text-center" style="background: linear-gradient(135deg, #e3f2fd, #f9fbe7); border-bottom: 2px solid #e8ebf5;">
+  <div class="container">
+    <h1 class="fw-bold display-5 mb-3" style="color: #4B5EAA;">Let’s Grow Together</h1>
+    <p class="lead text-muted mb-0">
+      Questions about round-ups, P2P lending, loan or rent collection, or daily earner tools?<br>
+      We’re here to help you grow — safely, smartly, and confidently.
+    </p>
+  </div>
+</section>
+
+<!-- 📞 CONTACT SECTION -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <!-- 🌍 Contact Info -->
+      <div class="col-lg-5">
+        <div class="card info-card border-0 shadow-sm p-4 h-100" style="border: 1px solid #ccc !important;">
+          <h4 class="fw-bold mb-4" style="color: #4B5EAA;">Reach Out to Us</h4>
+          <p class="text-muted mb-4">We love hearing from Nebo users, partners, and dreamers. Let’s connect.</p>
+          <div class="d-flex align-items-start mb-3">
+            <i class="bi bi-geo-alt-fill fs-3 text-warning me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-0">Our Office</h6>
+              <p class="text-muted mb-0">Nairobi, Kenya</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start mb-3">
+            <i class="bi bi-envelope-fill fs-3 text-warning me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-0">Email Us</h6>
+              <p class="text-muted mb-0">support@nebo.africa</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start">
+            <i class="bi bi-people-fill fs-3 text-warning me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-0">Partnerships</h6>
+              <p class="text-muted mb-0">partners@nebo.africa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 📝 Contact Form -->
+      <div class="col-lg-7">
+        <div class="card form-card border-0 shadow-sm p-4" style="border: 1px solid #ccc !important;">
+          <h4 class="fw-bold mb-4" style="color: #4B5EAA;">Send Us a Message</h4>
+          <form method="POST" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Your Name</label>
+              <input type="text" class="form-control form-control-lg" id="name" name="name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Email Address</label>
+              <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="goal" class="form-label fw-semibold">Savings Goal (Optional)</label>
+              <input type="text" class="form-control form-control-lg" id="goal" name="goal" placeholder="e.g., Save KSh 100K for land">
+            </div>
+
+            <div class="mb-3">
+              <label for="interest" class="form-label fw-semibold">What’s Your Interest?</label>
+              <select class="form-select form-select-lg" id="interest" name="interest">
+                <option>Round-Up Savings</option>
+                <option>P2P Lending (Principal Protected)</option>
+                <option>Goal Setting (SACCOs/Land/Cars)</option>
+                <option>Loan/Rent Collection</option>
+                <option>Daily Earner Tools</option>
+                <option>Real-Time Credit Assessment</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label fw-semibold">Your Message</label>
+              <textarea class="form-control form-control-lg" id="message" name="message" rows="5" placeholder="Ask us anything…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-warning btn-lg w-100 shadow-sm fw-bold">
+              <i class="bi bi-send-fill me-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 🖼️ CTA IMAGE SECTION -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80"
+             alt="African business collaboration"
+             class="img-fluid rounded-4 shadow">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-3" style="color: #4B5EAA;">We’re Building Africa’s Financial Circle</h2>
+        <p class="lead text-muted">
+          At Nebo, every connection creates opportunity. Whether you’re a saver, lender, or entrepreneur — Nebo connects Africans who help each other grow through smart saving and lending.
+        </p>
+        <p class="text-muted">
+          From round-up savings to P2P lending, we’re making sure no one grows alone. Let’s collaborate, invest, and power Africa’s financial future — together.
+        </p>
+        <a href="/download" class="btn btn-warning px-4 fw-bold shadow-sm">Join Nebo</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block style %}
+<style>
+/* 🌈 Hero */
+.text-gradient {
+  background: linear-gradient(90deg, #4B5EAA, #F6C90E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🧊 Cards */
+.info-card, .form-card {
+  border-radius: 1.5rem;
+  background: #fff;
+  transition: all 0.4s ease;
+}
+.info-card:hover, .form-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ✨ Buttons */
+.btn-warning {
+  background: linear-gradient(135deg, #ffce34, #f7b731);
+  border: none;
+  transition: 0.3s ease;
+}
+.btn-warning:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(255, 193, 7, 0.4);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .info-card, .form-card {
+    padding: 1.5rem;
+  }
+  h1, h2 {
+    font-size: 1.8rem;
+  }
+}
+</style>
+{% endblock %}

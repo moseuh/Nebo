@@ -1,0 +1,322 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: #4B5EAA;
+    padding: 1rem 0;
+}
+
+.navbar-brand img {
+    margin-right: 12px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 600;
+    padding: 10px 15px;
+}
+
+.nav-link:hover, .nav-link.btn-outline-warning {
+    color: #FFD700 !important;
+    border-color: #FFD700;
+}
+
+.hero-section {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    max-width: 600px;
+}
+
+.hero-section .btn {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #6c757d; /* Grey border */
+}
+
+.card i {
+    color: #4B5EAA !important; /* Grey icons */
+}
+
+.text-box {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1), -5px -5px 15px rgba(255, 255, 255, 0.7);
+    border: 2px solid #4B5EAA;
+}
+
+.accordion-button {
+    font-weight: 600;
+    background-color: #ffffff;
+    color: #4B5EAA;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #4B5EAA;
+    color: #FFD700;
+}
+
+footer {
+    background-color: #333;
+    padding: 2rem 0;
+    color: #fff;
+}
+
+footer a {
+    text-decoration: none;
+    color: #FFD700;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.btn-warning {
+    background-color: #FFD700;
+    border-color: #FFD700;
+    color: #333;
+    font-weight: 600;
+    padding: 10px 20px;
+}
+
+.btn-warning:hover {
+    background-color: #FFC107;
+    border-color: #FFC107;
+}
+
+.btn-outline-dark {
+    border-color: #4B5EAA;
+    color: #4B5EAA;
+}
+
+.btn-outline-dark:hover {
+    background-color: #4B5EAA;
+    color: #FFD700;
+}
+
+.btn-outline-light {
+    border-color: #fff;
+    color: #fff;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #4B5EAA;
+}
+
+h1, h2, h3, h5 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+p, .lead {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+/* reduce vertical spacing between sections (was 6rem) */
+.py-6 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* tighter headings inside sections */
+section h2 {
+    margin-bottom: 1rem;
+    padding-top: 0.2rem;
+}
+
+/* make sections slightly closer together */
+section {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 0; /* rely on padding rather than big margins */
+}
+
+/* ensure immediate children render above gradient overlay */
+section > .container,
+section > .row,
+section > .card,
+section > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* subtle diagonal gradient overlay for non-hero sections */
+section:not(.hero-section)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(135deg,
+        rgba(75,94,170,0.03) 0%,
+        rgba(255,215,0,0.02) 50%,
+        rgba(6,190,182,0.01) 100%);
+    z-index: 0;
+}
+
+/* slightly stronger polished backgrounds for .bg-light sections */
+.bg-light {
+    background-image: linear-gradient(180deg, #fbfbfd 0%, #f7f7fb 100%);
+}
+
+/* ensure cards keep contrast above gradients */
+.card {
+    background: #ffffff;
+    z-index: 2;
+}
+
+/* small responsive tweak: even tighter spacing on mobile */
+@media (max-width: 768px) {
+    .py-6 { padding-top: 2rem; padding-bottom: 2rem; }
+    .navbar-modern .navbar-nav { gap: 0.6rem; }
+}
+
+/* Modern black navbar with even spacing */
+.navbar-modern {
+    background: #000; /* solid black */
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+}
+
+/* Brand */
+.navbar-modern .navbar-brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.2px;
+}
+.navbar-modern .navbar-brand img {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.06);
+    object-fit: cover;
+}
+
+/* Nav links spacing and style */
+.navbar-modern .navbar-nav {
+    display: flex;
+    gap: 1rem; /* even spacing between items */
+    align-items: center;
+}
+.navbar-modern .nav-link {
+    color: rgba(255,255,255,0.92);
+    padding: 0.5rem 0.6rem;
+    font-weight: 600;
+    transition: color .12s ease, transform .12s ease;
+    border-radius: 6px;
+}
+.navbar-modern .nav-link:hover {
+    color: #FFD700; /* gold on hover */
+    background: rgba(255,215,0,0.04);
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Toggler color for dark background */
+.navbar-modern .navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Ensure download button keeps ripple design and stands out on black */
+.navbar-modern .btn-download {
+    background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    color: #fff !important;
+    border: 1px solid rgba(255,215,0,0.12);
+    min-width: 96px;
+    padding: 0.34rem 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* keep label above waves */
+.btn-download .btn-label {
+    position: relative;
+    z-index: 4;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* gold ripple rings (reuse existing ripple rules if present) */
+.btn-download::before,
+.btn-download::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48%;
+    height: 48%;
+    transform: translate(-50%, -50%) scale(0.2);
+    border-radius: 999px;
+    border: 2px solid rgba(255,215,0,0.18);
+    opacity: 0;
+    z-index: 2;
+    pointer-events: none;
+    mix-blend-mode: screen;
+    animation: ripple 2600ms infinite cubic-bezier(.2,.9,.2,1);
+}
+.btn-download::after { animation-delay: 1300ms; border-color: rgba(255,215,0,0.12); }
+
+/* ripple and glow keyframes (ensure these exist once) */
+@keyframes ripple {
+    0% { transform: translate(-50%, -50%) scale(0.2); opacity: 0.9; }
+    60% { opacity: 0.24; }
+    100% { transform: translate(-50%, -50%) scale(2.6); opacity: 0; }
+}
+@keyframes glow {
+    0% { box-shadow: 0 6px 18px rgba(255,215,0,0.04); }
+    50% { box-shadow: 0 10px 30px rgba(255,215,0,0.09); transform: translateY(-1px); }
+    100% { box-shadow: 0 6px 18px rgba(255,215,0,0.04); transform: translateY(0); }
+}
+.btn-download { animation: glow 3.6s ease-in-out infinite; }
+
+/* responsive tweaks: slightly reduce gap on small screens */
+@media (max-width: 576px) {
+    .navbar-modern .navbar-nav { gap: 0.5rem; }
+    .navbar-modern .brand-text { font-size: 0.98rem; }
+    .navbar-modern .nav-link { padding: 0.4rem 0.45rem; font-weight: 500; }
+}

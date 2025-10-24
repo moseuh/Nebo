@@ -1,0 +1,688 @@
+{% extends 'base.html' %}
+{% block title %}Nebo — Save, Lend & Grow Together{% endblock %}
+
+{% block content %}
+<!-- 🌅 HERO -->
+<section class="hero-section position-relative text-white d-flex align-items-center"
+  style="background: url('https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; height: 550px;">
+  <div class="overlay" style="position:absolute; inset:0; background: rgba(0,0,0,0.55);"></div>
+  <div class="container position-relative text-start">
+    <div class="col-lg-7">
+      <h1 class="display-4 fw-bold mb-3">You Can’t Be Broke on Nebo</h1>
+            <h4 class="dis4lay-4 fw-bold mb-3">Haba Haba..Hujaza kibaba</h4>
+      <p class="lead mb-4">
+       Nebo brings checking, savings, investing, and retirement together into one simple app.
+      </p>
+      <a href="/download" class="btn btn-warning btn-lg me-3 shadow">Get the App</a>
+      <a href="/how-it-works" class="btn btn-outline-light btn-lg">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- 💡 WHAT WE DO -->
+<!-- 🌟 WHAT YOU CAN DO WITH NEBO -->
+<section id="services" class="py-5 bg-white">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4 text-gradient">What You Can Do with Nebo</h2>
+    <p class="text-muted mb-5">We don’t lend — we connect, automate, and empower every transaction you make.</p>
+
+    <div class="row g-4">
+      <!-- Round-Up Savings -->
+      <div class="col-md-3 d-flex">
+        <div class="card shadow-sm border flex-fill text-center p-4">
+          <div class="mb-3 text-primary"><i class="bi bi-piggy-bank-fill fs-1"></i></div>
+          <h5 class="fw-bold">Round-Up Savings</h5>
+          <p>Every time you spend, Nebo rounds up your change — building wealth quietly while you live your life.</p>
+
+          <!-- connect / invest buttons -->
+          <div class="mt-3">
+            <button type="button" class="btn btn-outline-primary open-apply-modal"
+                    data-product="Round-Up Savings" data-type="Connect">Connect</button>
+            <button type="button" class="btn btn-warning ms-2 open-apply-modal"
+                    data-product="Round-Up Savings" data-type="Investor">Invest</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smart Shopping -->
+      <div class="col-md-3 d-flex">
+        <div class="card shadow-sm border flex-fill text-center p-4">
+          <div class="mb-3 text-success"><i class="bi bi-bag-heart-fill fs-1"></i></div>
+          <h5 class="fw-bold">Smart Shopping</h5>
+          <p>Get cool deals from partner stores. Even black tax moments become savings opportunities.</p>
+
+          <div class="mt-3">
+            <button type="button" class="btn btn-outline-primary open-apply-modal"
+                    data-product="Smart Shopping" data-type="Connect">Connect</button>
+            <button type="button" class="btn btn-warning ms-2 open-apply-modal"
+                    data-product="Smart Shopping" data-type="Investor">Invest</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stock Cycle Financing -->
+      <div class="col-md-3 d-flex">
+        <div class="card shadow-sm border flex-fill text-center p-4">
+          <div class="mb-3 text-warning"><i class="bi bi-arrow-repeat fs-1"></i></div>
+          <h5 class="fw-bold">Stock Cycle Financing</h5>
+          <p>We match business owners who lend and borrow safely — Nebo never lends; we just connect people.</p>
+
+          <div class="mt-3">
+            <button type="button" class="btn btn-outline-primary open-apply-modal"
+                    data-product="Stock Cycle Financing" data-type="Apply">Apply</button>
+            <button type="button" class="btn btn-warning ms-2 open-apply-modal"
+                    data-product="Stock Cycle Financing" data-type="Investor">Invest</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Growth Partners -->
+      <div class="col-md-3 d-flex">
+        <div class="card shadow-sm border flex-fill text-center p-4">
+          <div class="mb-3 text-info"><i class="bi bi-graph-up-arrow fs-1"></i></div>
+          <h5 class="fw-bold">Growth Partners</h5>
+          <p>Grow your savings through money market funds, P2P lending, and vetted partner investments.</p>
+
+          <div class="mt-3">
+            <button type="button" class="btn btn-outline-primary open-apply-modal"
+                    data-product="Growth Partners" data-type="Connect">Connect</button>
+            <button type="button" class="btn btn-warning ms-2 open-apply-modal"
+                    data-product="Growth Partners" data-type="Investor">Invest</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- 🧡 FRIENDS & FAMILY -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+                  <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded mb-3" alt="Business finance">
+
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold text-gradient mb-3">Don’t Lose Friends Over Money</h2>
+        <p class="lead text-muted">
+          Money ruins good friendships — we fix that. Nebo handles repayments, e-signatures, and smart reminders so you never have to nag.
+        </p>
+        <p class="text-muted mb-3">
+          You can lend or borrow with peace of mind. Whether you’re helping a friend or family member, Nebo manages it all — securely and transparently.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 🌍 DIASPORA REMITTANCES -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded mb-3" alt="Investments">
+
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <h2 class="fw-bold text-gradient mb-3">Save as You Send — Diaspora Remittances</h2>
+        <p class="lead text-muted">
+          Sending money home? With Nebo, part of your remittance automatically grows your savings or investments.
+        </p>
+        <p class="text-muted">
+          Every dollar you send back home builds not only your loved ones’ future — but yours too.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 📈 SHOW YOUR POTENTIAL -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-gradient mb-3">Show Your Potential</h2>
+    <p class="lead text-muted mb-4">
+      Your money’s got potential, and we’ll help you see it. Adjust your inputs below to visualize how your investments can grow over time.
+    </p>
+
+    <div class="card shadow-sm border p-4 mx-auto" style="max-width: 850px;">
+      <!-- Input Controls -->
+      <div class="row g-3 text-start mb-4">
+        <div class="col-md-3 col-sm-6">
+          <label class="form-label fw-semibold">Initial Deposit ($)</label>
+          <input type="number" id="initialDeposit" class="form-control" value="100" min="0" step="10">
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <label class="form-label fw-semibold">Contributions ($)</label>
+          <input type="number" id="contribution" class="form-control" value="20" min="0" step="10">
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <label class="form-label fw-semibold">Frequency</label>
+          <select id="frequency" class="form-select">
+            <option value="annual">Annual</option>
+            <option value="monthly" selected>Monthly</option>
+            <option value="weekly">Weekly</option>
+            <option value="daily">Daily</option>
+          </select>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <label class="form-label fw-semibold">Years to Invest</label>
+          <input type="range" id="yearsToInvest" class="form-range" min="1" max="40" value="20">
+          <div class="small text-muted text-center">Years: <span id="yearsLabel">20</span></div>
+        </div>
+      </div>
+
+      <div class="row g-3 text-start mb-4">
+        <div class="col-md-6 col-sm-12">
+          <label class="form-label fw-semibold">Average Annual Return (%)</label>
+          <input type="number" id="annualReturn" class="form-control" value="8" step="0.1" min="0" max="20">
+        </div>
+        <div class="col-md-6 col-sm-12">
+          <button id="calculateBtn" class="btn btn-primary w-100 mt-4">Calculate My Estimate</button>
+        </div>
+      </div>
+
+      <!-- Chart -->
+      <div style="position: relative; height: 350px;">
+        <canvas id="potentialChart"></canvas>
+      </div>
+
+      <!-- Results -->
+      <div class="mt-4">
+        <h5 class="fw-bold text-primary">Estimated Future Value:</h5>
+        <h3 id="futureValue" class="fw-bold">$0</h3>
+        <p class="text-muted small">Based on your inputs and compound growth over time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const ctx = document.getElementById('potentialChart').getContext('2d');
+  const initialDeposit = document.getElementById('initialDeposit');
+  const contribution = document.getElementById('contribution');
+  const frequency = document.getElementById('frequency');
+  const yearsToInvest = document.getElementById('yearsToInvest');
+  const yearsLabel = document.getElementById('yearsLabel');
+  const annualReturn = document.getElementById('annualReturn');
+  const futureValue = document.getElementById('futureValue');
+  const calculateBtn = document.getElementById('calculateBtn');
+
+  const chart = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: [],
+      datasets: [{
+        label: 'Projected Growth',
+        borderColor: '#00a86b',
+        backgroundColor: 'rgba(0, 168, 107, 0.2)',
+        borderWidth: 3,
+        tension: 0.3,
+        fill: true,
+        data: []
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { ticks: { color: '#333' }, beginAtZero: true },
+        x: { ticks: { color: '#333' } }
+      }
+    }
+  });
+
+  function compoundGrowth(P, r, n, t, contrib, freq) {
+    const freqMap = { daily: 365, weekly: 52, monthly: 12, annual: 1 };
+    const f = freqMap[freq];
+    const r_per = r / f;
+    const totalPeriods = t * f;
+    let future = P * Math.pow(1 + r_per, totalPeriods);
+
+    for (let i = 1; i <= totalPeriods; i++) {
+      future += contrib * Math.pow(1 + r_per, totalPeriods - i);
+    }
+    return future;
+  }
+
+  function updateChart() {
+    const P = parseFloat(initialDeposit.value);
+    const contrib = parseFloat(contribution.value);
+    const freq = frequency.value;
+    const years = parseInt(yearsToInvest.value);
+    const r = parseFloat(annualReturn.value) / 100;
+
+    yearsLabel.textContent = years;
+
+    const values = [];
+    for (let i = 0; i <= years; i++) {
+      values.push(compoundGrowth(P, r, i, i, contrib, freq));
+    }
+
+    chart.data.labels = Array.from({ length: years + 1 }, (_, i) => `${i}`);
+    chart.data.datasets[0].data = values;
+    chart.update();
+
+    const finalValue = values[values.length - 1];
+    futureValue.textContent = `$${finalValue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  }
+
+  calculateBtn.addEventListener('click', updateChart);
+  yearsToInvest.addEventListener('input', () => { yearsLabel.textContent = yearsToInvest.value; });
+  updateChart();
+});
+</script>
+
+
+
+<!-- 📊 DATA INSIGHTS -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <img src="https://images.unsplash.com/photo-1629904853716-f0bc54eea481?auto=format&fit=crop&w=900&q=80"
+             alt="Data Insights" class="img-fluid rounded-4 shadow-sm">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold text-gradient mb-3">Powered by 2,400+ Data Points</h2>
+        <p class="lead text-muted">
+          Nebo uses over 2,400 behavioral and financial data points to understand your spending and creditworthiness — empowering smarter lending and fairer opportunities.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ⚰️ WEALTH TRANSFER & NEXT OF KIN -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Image -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=900"
+             alt="Wealth Transfer Africa" class="img-fluid rounded-4 shadow-sm"></div>
+
+      <!-- Text -->
+      <div class="col-lg-6">
+        <h2 class="fw-bold text-gradient mb-3">If You’re Gone, Your Money Shouldn’t Be</h2>
+        <p class="lead text-muted mb-3">
+          Across Africa, <strong>over $60 billion in personal wealth</strong> is lost every year due to unclaimed accounts, unshared PINs, and no structured next-of-kin handovers.
+        </p>
+        <p class="text-muted mb-3">
+          Nebo ensures that even if the unexpected happens, your savings, loans, and investments reach your chosen next of kin — automatically and securely.
+        </p>
+        <ul class="list-unstyled text-muted mb-4">
+          <li>✔️ Verified next-of-kin registration</li>
+          <li>✔️ Automated transfer triggers after verified death reports</li>
+          <li>✔️ Secure, private data management</li>
+        </ul>
+        <p class="fw-semibold text-primary">
+          Wealth shouldn’t disappear — it should continue your story.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 💬 TESTIMONIALS -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-gradient mb-5">What People Are Saying</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border p-4">
+          <p class="fst-italic">"Nebo helped me manage lending to friends without losing them — reminders, signatures, everything handled."</p>
+          <h6 class="fw-bold mt-3">— Kevin, Nairobi</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border p-4">
+          <p class="fst-italic">"My business grew using Nebo’s stock cycle matching — simple, transparent, and community-driven."</p>
+          <h6 class="fw-bold mt-3">— Rita, Accra</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border p-4">
+          <p class="fst-italic">"Sending money home from London now builds my savings too — Nebo changed how I see remittances."</p>
+          <h6 class="fw-bold mt-3">— Brian, London</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ❓ FAQ -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5 text-gradient">FAQs</h2>
+
+    <div class="accordion" id="faqAccordion">
+      
+      <!-- 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Does Nebo lend money?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            No. Nebo doesn’t lend — we only connect lenders and borrowers through verified smart contracts in a safe and transparent way.
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            How safe is Nebo?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Nebo uses bank-level encryption, e-signatures, and 2FA. Every interaction is recorded, verified, and secure — ensuring your data and funds are protected at all times.
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Can I earn from my savings?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes. Nebo partners with trusted Money Market Funds (MMFs), ETFs, and P2P lending platforms to help your savings earn consistent returns.
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+            What if my friend or relative doesn’t pay back?
+          </button>
+        </h2>
+        <div id="faq4" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Nebo keeps friendships intact with smart reminders, e-signatures, and automated repayment tracking. You’ll never have to chase anyone or lose friends over money again.
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+            How does Nebo assess my creditworthiness?
+          </button>
+        </h2>
+        <div id="faq5" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Nebo uses over <strong>2,400 behavioral and financial data points</strong> — from your spending patterns, consistency, and saving behavior — to give you a true picture of your creditworthiness beyond traditional credit scores.
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">
+            Can I use Nebo for diaspora remittances?
+          </button>
+        </h2>
+        <div id="faq6" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Absolutely. If you’re sending money home, you can choose to automatically save a portion or invest through Nebo — turning remittances into long-term growth for your family and community.
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq7">
+            What’s “Stock Cycle Financing”?
+          </button>
+        </h2>
+        <div id="faq7" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            It’s our business matching model. Nebo connects entrepreneurs who want to lend or borrow against their stock or inventory. We don’t lend — we just make it safe, transparent, and fair.
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq8">
+            What about “Black Tax”? Can I still save?
+          </button>
+        </h2>
+        <div id="faq8" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes. Even when you send money to family or friends, Nebo lets you save a small portion automatically — so you give, support, and still grow your wealth guilt-free.
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq9">
+            Can businesses use Nebo?
+          </button>
+        </h2>
+        <div id="faq9" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes! SMEs and entrepreneurs can access stock cycle financing, connect with verified lenders, and even build a Nebo savings habit for business growth and stability.
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq10">
+            Is Nebo regulated?
+          </button>
+        </h2>
+        <div id="faq10" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Nebo partners with licensed financial institutions and operates within digital finance compliance frameworks, ensuring all user funds and operations follow local and international standards.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 🚀 CTA -->
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h2 class="fw-bold text-gradient mb-3">Nebo — Where Money Meets Humanity</h2>
+    <p class="lead mb-4 text-muted">Join a community that saves smart, lends kindly, and grows together.</p>
+    <a href="/download" class="btn btn-warning btn-lg shadow">Get Started</a>
+  </div>
+</section>
+
+<!-- insert this modal once (near the end of the content block, before {% endblock %}) -->
+<div class="modal fade" id="applyModal" tabindex="-1" aria-labelledby="applyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="applyModalLabel">Request</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="applyForm" class="row g-3">
+          <input type="hidden" id="reqProduct" name="product" value="">
+          <div class="col-md-6">
+            <label class="form-label">Full name</label>
+            <input type="text" id="fullName" name="name" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Phone</label>
+            <input type="tel" id="phone" name="phone" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">What do you need?</label>
+            <select id="needType" name="need" class="form-select">
+              <option>Connect</option>
+              <option>Apply</option>
+              <option>Investor</option>
+            </select>
+          </div>
+
+          <!-- shown only for Investors -->
+          <div class="col-12 d-none" id="amountGroup">
+            <label class="form-label">Contribution / Investment Amount (USD)</label>
+            <input type="number" id="investAmount" name="amount" class="form-control" min="1" step="0.01">
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Notes / What do you need?</label>
+            <textarea id="notes" name="notes" class="form-control" rows="3"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="submitFormBtn" class="btn btn-primary">Submit Request</button>
+        <button type="button" id="payBtn" class="btn btn-warning d-none">Pay</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctx = document.getElementById('growthChart');
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['Now', '1 yr', '2 yr', '3 yr', '5 yr', '10 yr'],
+    datasets: [{
+      label: 'P2P Investment Growth',
+      data: [100, 120, 150, 190, 260, 420],
+      borderWidth: 3,
+      fill: false,
+      borderColor: '#f7b731'
+    },{
+      label: 'ETF Growth',
+      data: [100, 115, 140, 180, 240, 400],
+      borderWidth: 3,
+      borderDash: [5,5],
+      fill: false,
+      borderColor: '#4B5EAA'
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { position: 'bottom' } },
+    scales: { y: { beginAtZero: false } }
+  }
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const modalEl = document.getElementById('applyModal');
+  const modal = modalEl ? new bootstrap.Modal(modalEl) : null;
+  const reqProduct = document.getElementById('reqProduct');
+  const needType = document.getElementById('needType');
+  const amountGroup = document.getElementById('amountGroup');
+  const payBtn = document.getElementById('payBtn');
+  const submitBtn = document.getElementById('submitFormBtn');
+
+  // open modal for any card button
+  document.querySelectorAll('.open-apply-modal').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (!modal) return;
+      const product = btn.dataset.product || '';
+      const type = btn.dataset.type || 'Connect';
+      document.getElementById('applyModalLabel').textContent = `${type} — ${product}`;
+      reqProduct.value = product;
+      needType.value = type;
+      // toggle investor UI
+      const isInvestor = type.toLowerCase() === 'investor';
+      amountGroup.classList.toggle('d-none', !isInvestor);
+      payBtn.classList.toggle('d-none', !isInvestor);
+      modal.show();
+    });
+  });
+
+  // change handler for needType select
+  needType && needType.addEventListener('change', function () {
+    const isInvestor = this.value.toLowerCase() === 'investor';
+    amountGroup.classList.toggle('d-none', !isInvestor);
+    payBtn.classList.toggle('d-none', !isInvestor);
+  });
+
+  // submit request (AJAX placeholder)
+  submitBtn && submitBtn.addEventListener('click', function () {
+    const form = document.getElementById('applyForm');
+    const data = {
+      product: reqProduct.value,
+      name: document.getElementById('fullName').value,
+      email: document.getElementById('email').value,
+      phone: document.getElementById('phone').value,
+      need: needType.value,
+      amount: document.getElementById('investAmount').value,
+      notes: document.getElementById('notes').value
+    };
+    // TODO: replace with real POST endpoint
+    fetch('/inquiries', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(r => {
+      if (r.ok) {
+        // simple UX: close modal and show alert
+        bootstrap.Modal.getInstance(modalEl).hide();
+        alert('Request submitted. We will contact you shortly.');
+      } else {
+        alert('Submission failed. Try again.');
+      }
+    }).catch(() => alert('Network error.'));
+  });
+
+  // pay button: redirect to payment page with params (replace with your flow)
+  payBtn && payBtn.addEventListener('click', function () {
+    const amt = encodeURIComponent(document.getElementById('investAmount').value || '0');
+    const product = encodeURIComponent(reqProduct.value || '');
+    // change /pay to your payment endpoint
+    window.location.href = `/pay.php?product=${product}&amount=${amt}`;
+  });
+});
+</script>
+{% endblock %}
+
+{% block style %}
+<style>
+.text-gradient {
+  background: linear-gradient(90deg, #4B5EAA, #F6C90E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.card { border-radius: 1rem; transition: 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.btn-warning { background: linear-gradient(135deg, #ffce34, #f7b731); border: none; }
+</style>
+{% endblock %}
